@@ -8,12 +8,14 @@
 - Fautes d'orthographe, d'accord et de typographie (messages, descriptions, navettes, messages de mort).
 - Noms générés : armes uniques, factions, colonies, lieux, livres, œuvres d'art.
 - Phrases des interactions entre colons.
+- Textes absents de la traduction officielle, affichés en anglais (options d'affichage de la 1.7, blessures d'Anomaly et d'Odyssey…).
+- Un même terme partout : capsule de transport, repos de la mort, arme consciente, tempête d'éclairs…
 - « de le guerrier » devient « du guerrier » : le jeu écrivait « de guerrier ».
 - « le jugement de Aliyeva » devient « le jugement d'Aliyeva » : le jeu oubliait l'élision devant un nom en couleur.
 
 Chaque correction ne remplace que le texte officiel qu'elle vise : si une mise à jour du jeu ou un autre mod change ce texte, il est laissé tel quel. Le mod devient donc inutile, sans gêner, quand la traduction officielle est corrigée. Les noms déjà générés dans une partie ne changent pas.
 
-[EN] For players using the official French translation only. Fixes spelling, agreements and generated names in the French texts of RimWorld and its DLCs, until the same corrections are merged in the official translation (github.com/Ludeon/RimWorld-fr) and shipped with the game. Other languages are not affected.
+[EN] For players using the official French translation only. Fixes spelling, agreements and generated names, and adds missing texts, in the French texts of RimWorld and its DLCs, until the same corrections are merged in the official translation (github.com/Ludeon/RimWorld-fr) and shipped with the game. Other languages are not affected.
 
 No Defs are changed and saves are untouched: safe to add or remove at any time. No DLC is required.</description>
   <supportedVersions>

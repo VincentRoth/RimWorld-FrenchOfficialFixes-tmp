@@ -104,6 +104,12 @@ namespace FrenchOfficialFixes
                 XElement oldValue = item.Element("old");
                 XElement newValue = item.Element("new");
                 Result result = Result.Skipped;
+                // a text without <old> is missing from the official translation: only added when its DLC is there
+                if (oldValue == null && !ModuleActive(item.Attribute("module").Value))
+                {
+                    summary.skipped++;
+                    continue;
+                }
                 switch (item.Name.LocalName)
                 {
                     case "Keyed":
@@ -132,12 +138,28 @@ namespace FrenchOfficialFixes
         private static Result ApplyKeyed(LoadedLanguage language, string key, string oldText, string newText)
         {
             if (!language.keyedReplacements.TryGetValue(key, out var entry))
-                return Result.Skipped;
+                return oldText == null ? AddKeyed(language, key, newText) : Result.Skipped;
             if (entry.value == newText)
                 return Result.UpToDate;
             if (entry.isPlaceholder || entry.value != oldText)
                 return Result.Skipped;
             entry.value = newText;
+            return Result.Applied;
+        }
+
+        private static bool ModuleActive(string module) =>
+            module == "Core" || ModsConfig.IsActive("ludeon.rimworld." + module.ToLowerInvariant());
+
+        // Text missing from the official translation (new content of the game): the game would show the English one
+        private static Result AddKeyed(LoadedLanguage language, string key, string newText)
+        {
+            language.keyedReplacements.Add(key, new LoadedLanguage.KeyedReplacement
+            {
+                key = key,
+                value = newText,
+                fileSource = "FrenchOfficialFixes",
+                fileSourceFullPath = FrenchOfficialFixesMod.CorrectionsPath
+            });
             return Result.Applied;
         }
 

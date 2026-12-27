@@ -2,7 +2,7 @@
 
 Temporary mod: ships the corrections proposed to the official French translation ([Ludeon/RimWorld-fr](https://github.com/Ludeon/RimWorld-fr)) until they are merged and released with the game. RimWorld 1.7, needs Harmony. Other languages are not affected.
 
-Corrections come from pull requests [629](https://github.com/Ludeon/RimWorld-fr/pull/629) (texts), [630](https://github.com/Ludeon/RimWorld-fr/pull/630) (unique weapons, interactions) and [631](https://github.com/Ludeon/RimWorld-fr/pull/631) (generated names), plus a fourth one not sent yet (ideoligion descriptions): 513 entries (68 Keyed, 258 texts and 149 lists in DefInjected, 38 word files).
+Corrections come from pull requests [629](https://github.com/Ludeon/RimWorld-fr/pull/629) (texts), [630](https://github.com/Ludeon/RimWorld-fr/pull/630) (unique weapons, interactions) and [631](https://github.com/Ludeon/RimWorld-fr/pull/631) (generated names), plus a fourth one, to be sent once these three are merged (ideoligion descriptions, remaining mistakes, texts missing from the official translation, terms made consistent): 1063 entries (148 Keyed, 701 texts and 176 lists in DefInjected, 38 word files).
 
 ## Why code is needed
 
@@ -20,7 +20,9 @@ A mod can override Keyed entries and single DefInjected texts with a plain `Lang
 | `LanguageWorker_French.PostProcessedInt` (transpiler) | "de le" becomes "du". Vanilla replaces it with "de". |
 | `LanguageWorker_French.PostProcessedInt` (prefix) | "de Aliyeva" becomes "d'Aliyeva" when the name is colored. Vanilla only elides before a plain vowel, and finds the color tag instead. Names in "h" are left as they are ("de Harry"). |
 
-Every correction stores the old and the new text. It is applied only when the loaded text is exactly the old one, so a text changed by a game update or by another mod is never touched. The log gives the result: `[FrenchOfficialFixes] 513 corrections applied, 0 already in the official translation, 0 skipped`. With a DLC missing, its corrections count as skipped.
+Every correction stores the old and the new text. It is applied only when the loaded text is exactly the old one, so a text changed by a game update or by another mod is never touched. The log gives the result: `[FrenchOfficialFixes] 1063 corrections applied, 0 already in the official translation, 0 skipped`. With a DLC missing, its corrections count as skipped.
+
+An entry without an old text is missing from the official translation (mostly content added in 1.7, shown in English). It is added only when the key is still absent, and only when its DLC is active.
 
 The game also contracts "de le" before a verb, where "le" is a pronoun ("essayer de le tuer"). In texts written as is, the mod puts a non-breaking space between the two words so that the contraction does not apply. This covers the translations of other mods too.
 
