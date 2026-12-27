@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchOfficialFixes</packageId>
+  <name>French Official Translation Fixes</name>
+  <author>Dibolic</author>
+  <description>[FR] Corrige la traduction française officielle de RimWorld et de ses DLC, en attendant que ces corrections soient acceptées par ses traducteurs et livrées avec le jeu.
+
+- Fautes d'orthographe, d'accord et de typographie (messages, descriptions, navettes, messages de mort).
+- Noms générés : armes uniques, factions, colonies, lieux, livres, œuvres d'art.
+- Phrases des interactions entre colons.
+- « de le guerrier » devient « du guerrier » : le jeu écrivait « de guerrier ».
+- « le jugement de Aliyeva » devient « le jugement d'Aliyeva » : le jeu oubliait l'élision devant un nom en couleur.
+
+Chaque correction ne remplace que le texte officiel qu'elle vise : si une mise à jour du jeu ou un autre mod change ce texte, il est laissé tel quel. Le mod devient donc inutile, sans gêner, quand la traduction officielle est corrigée. Les noms déjà générés dans une partie ne changent pas.
+
+[EN] For players using the official French translation only. Fixes spelling, agreements and generated names in the French texts of RimWorld and its DLCs, until the same corrections are merged in the official translation (github.com/Ludeon/RimWorld-fr) and shipped with the game. Other languages are not affected.
+
+No Defs are changed and saves are untouched: safe to add or remove at any time. No DLC is required.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>ludeon.rimworld</li>
+    <li>ludeon.rimworld.royalty</li>
+    <li>ludeon.rimworld.ideology</li>
+    <li>ludeon.rimworld.biotech</li>
+    <li>ludeon.rimworld.anomaly</li>
+    <li>ludeon.rimworld.odyssey</li>
+  </loadAfter>
+</ModMetaData>
