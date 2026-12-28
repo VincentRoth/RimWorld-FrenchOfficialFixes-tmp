@@ -10467,13 +10467,21 @@ Redémarrer maintenant ?</new>
     <old>Livre sur le design de jeux videos par Tynan</old>
     <new>Livre sur le design de jeux vidéo par Tynan</new>
   </Keyed>
-  <Keyed module="Core" key="SaveModChanges">
-    <old>Sauver et appliquer les modif.</old>
-    <new>Sauver et appliquer les modifications</new>
-  </Keyed>
   <Keyed module="Core" key="AllIncompatibleMods">
     <old>Tous les mods incompatible</old>
     <new>Tous les mods incompatibles</new>
+  </Keyed>
+  <Keyed module="Core" key="ConfirmSteamWorkshopUpload">
+    <old>Êtes-vous sûr de vouloir envoyer cela au Steam Workshop ?
+
+Vous devez agréer aux conditions de service Steam Workshop. Lisez toutes les conditions ici :
+
+http://steamcommunity.com/sharedfiles/workshoplegalagreement</old>
+    <new>Êtes-vous sûr de vouloir envoyer cela au Steam Workshop ?
+
+Vous devez accepter les conditions d'utilisation du Steam Workshop. Lisez toutes les conditions ici :
+
+http://steamcommunity.com/sharedfiles/workshoplegalagreement</new>
   </Keyed>
   <Keyed module="Core" key="UploadBuildAssetPack">
     <new>Créer un pack de ressources</new>

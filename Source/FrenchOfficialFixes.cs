@@ -55,6 +55,9 @@ namespace FrenchOfficialFixes
     {
         private static void Prefix(bool ___dataIsLoaded, out bool __state) => __state = ___dataIsLoaded;
 
+        // First: SecondLanguage fills the missing texts with those of another language in its own postfix,
+        // and a text that is already there would then look like a translation to leave alone.
+        [HarmonyPriority(Priority.First)]
         private static void Postfix(LoadedLanguage __instance, bool __state)
         {
             // LoadData returns at once when the language is already loaded
