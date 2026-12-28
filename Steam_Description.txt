@@ -1,0 +1,44 @@
+[h1]Corrections de la traduction française officielle[/h1]
+
+[b]Mod temporaire.[/b] Il corrige la traduction française de RimWorld et de ses DLC en attendant que ces corrections arrivent dans le jeu. Elles ont été soumises aux responsables de la traduction officielle : une fois acceptées et livrées avec une mise à jour du jeu, ce mod n'aura plus de raison d'être.
+
+[h2]Où en sont les corrections ?[/h2]
+Toutes les corrections de textes (plus de 1 000) ont été proposées en décembre 2026 sur le [url=https://github.com/Ludeon/RimWorld-fr]dépôt de la traduction officielle[/url]. Elles sont en attente de relecture et peuvent encore changer :
+[list]
+[*][url=https://github.com/Ludeon/RimWorld-fr/pull/629]Fautes, accords et typographie[/url]
+[*][url=https://github.com/Ludeon/RimWorld-fr/pull/630]Noms des armes uniques et interactions[/url]
+[*][url=https://github.com/Ludeon/RimWorld-fr/pull/631]Noms de lieux et de factions[/url]
+[*][url=https://github.com/Ludeon/RimWorld-fr/pull/632]Descriptions d'idéologies[/url]
+[*][url=https://github.com/Ludeon/RimWorld-fr/pull/633]Textes absents[/url]
+[*]Termes harmonisés : [url=https://github.com/Ludeon/RimWorld-fr/pull/634]capsules et navettes[/url], [url=https://github.com/Ludeon/RimWorld-fr/pull/635]lieux et objets anciens[/url], [url=https://github.com/Ludeon/RimWorld-fr/pull/636]mécanoïdes[/url], [url=https://github.com/Ludeon/RimWorld-fr/pull/637]autres termes[/url]
+[/list]
+
+[h2]Ce que le mod corrige[/h2]
+[list]
+[*]Les fautes d'orthographe, d'accord et de typographie.
+[*]Les noms générés : armes uniques, factions, colonies, lieux, livres, œuvres d'art.
+[*]Les phrases des interactions entre colons et les descriptions d'idéologies.
+[*]Les textes restés en anglais, comme les options d'affichage de la 1.7.
+[*]Les objets qui avaient plusieurs noms : capsule de transport, repos de la mort, arme consciente…
+[*]Deux défauts qui viennent du code du jeu, et non de la traduction : « La lame de guerrier » devient « La lame du guerrier », et « Le jugement de Aliyeva » devient « Le jugement d'Aliyeva ».
+[/list]
+
+[h2]Utiliser le mod[/h2]
+[list]
+[*]Il faut jouer avec le français officiel et avoir le mod [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]. Aucun DLC n'est obligatoire.
+[*]Aucun réglage. Vous pouvez l'ajouter ou le retirer en cours de partie ; les noms déjà générés ne changent pas.
+[*]Chaque correction ne remplace que le texte officiel qu'elle vise. Si une mise à jour du jeu ou un autre mod a changé ce texte, il est laissé tel quel.
+[*]Version du jeu : 1.7.
+[/list]
+
+[h2]Quand le retirer ?[/h2]
+Quand les corrections seront livrées avec le jeu, je l'indiquerai ici. D'ici là, une mise à jour du jeu ne pose pas de problème : les textes déjà corrigés sont simplement ignorés.
+
+[h2]Signaler une erreur[/h2]
+Une faute, un texte resté en anglais, une correction discutable ? Écrivez-le dans les commentaires, avec le texte affiché (une capture d'écran aide beaucoup).
+
+[h2]Et les mods ?[/h2]
+Ce mod ne corrige que les textes du jeu et de ses DLC. Pour les mods : [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3853462455]Traductions françaises : tous les packs[/url].
+
+[hr][/hr]
+[i]English: temporary mod for players using the official French translation. It ships corrections already submitted to the official translation, until they are merged and released with the game. Other languages are not affected.[/i]

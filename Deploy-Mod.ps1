@@ -78,7 +78,7 @@ function Restore-GeneratedFiles([string]$source, [string]$dest) {
 # Folders excluded (matched by name at any depth)
 $excludeDirs = @('Source', '.git', '.vs', '.vscode', '.idea', 'obj', 'bin')
 # Files excluded (names / patterns)
-$excludeFiles = @('*.pdb', '*.ps1', '.gitignore', '.gitattributes', 'README.md', '*.slnx', '*.sln', '*.csproj', '*.user')
+$excludeFiles = @('*.pdb', '*.ps1', '.gitignore', '.gitattributes', 'README.md', 'Steam_Description.txt', '*.slnx', '*.sln', '*.csproj', '*.user')
 
 # /MIR mirrors (and deletes extras in destination); /XD /XF exclude. /NJH /NJS /NP = quieter output.
 $args = @($source, $Destination, '/MIR', '/XD') + $excludeDirs + @('/XF') + $excludeFiles + @('/NJH', '/NJS', '/NP', '/R:2', '/W:2')

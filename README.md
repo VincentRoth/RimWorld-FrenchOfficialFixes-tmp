@@ -1,8 +1,8 @@
-# French Official Translation Fixes
+# Corrections de la traduction française officielle (French Official Translation Fixes)
 
 Temporary mod: ships the corrections proposed to the official French translation ([Ludeon/RimWorld-fr](https://github.com/Ludeon/RimWorld-fr)) until they are merged and released with the game. RimWorld 1.7, needs Harmony. Other languages are not affected.
 
-Corrections come from pull requests [629](https://github.com/Ludeon/RimWorld-fr/pull/629) (texts), [630](https://github.com/Ludeon/RimWorld-fr/pull/630) (unique weapons, interactions) and [631](https://github.com/Ludeon/RimWorld-fr/pull/631) (generated names), plus a fourth one, to be sent once these three are merged (ideoligion descriptions, remaining mistakes, texts missing from the official translation, terms made consistent): 1063 entries (148 Keyed, 701 texts and 176 lists in DefInjected, 38 word files).
+Corrections come from pull requests [629](https://github.com/Ludeon/RimWorld-fr/pull/629) (texts), [630](https://github.com/Ludeon/RimWorld-fr/pull/630) (unique weapons, interactions) and [631](https://github.com/Ludeon/RimWorld-fr/pull/631) (generated names), plus six more sent on 27/12/2026, [632](https://github.com/Ludeon/RimWorld-fr/pull/632) to [637](https://github.com/Ludeon/RimWorld-fr/pull/637) (ideoligion descriptions, remaining mistakes, texts missing from the official translation, terms made consistent): 1063 entries (148 Keyed, 701 texts and 176 lists in DefInjected, 38 word files).
 
 ## Why code is needed
 
